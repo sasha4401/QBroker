@@ -143,7 +143,6 @@ func (b *brokerMessage) GetMessage(w http.ResponseWriter, r *http.Request) {
 }
 
 func main() {
-
 	port := flag.String("port", "8080", "порт, на котором запустится брокер сообщений")
 	flag.Parse()
 	adres := fmt.Sprintf(":%s", *port)
